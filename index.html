@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kristiyan Ivanov, Senior DevOps Engineer (remote, B2B and freelance)</title>
-<meta name="description" content="Senior DevOps engineer on Azure and Kubernetes. From 1-2 releases a month to several a day, with 99% fewer critical vulnerabilities. Available for remote B2B and freelance contracts.">
+<title>Kristiyan Ivanov, Senior DevOps Engineer</title>
+<meta name="description" content="Senior DevOps engineer, 7+ years. Azure, Kubernetes, GitOps, DevSecOps. Monthly releases to several deploys a day, 99% fewer critical vulnerabilities, 120 microservices. Remote B2B and freelance.">
 <meta name="theme-color" content="#f3f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="Kristiyan Ivanov, Senior DevOps Engineer">
-<meta property="og:description" content="From 1-2 releases a month to several deploys a day. Available for remote B2B and freelance contracts.">
+<meta property="og:description" content="Monthly releases to several deploys a day. 99% fewer critical vulnerabilities. 120 microservices. Remote B2B and freelance.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,234 +28,199 @@
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0b1220;
-    --ink: #e8edf5;
-    --slate: #9aa6b8;
-    --rule: #223049;
-    --rule-strong: #3a4a66;
-    --accent: #8f9bff;
-    --on-accent: #0b1220;
-    --go: #4cc47f;
+    --bg: #0b1220; --ink: #e8edf5; --slate: #9aa6b8; --rule: #223049; --rule-strong: #3a4a66;
+    --accent: #8f9bff; --on-accent: #0b1220; --go: #4cc47f;
   }
 }
-
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--ink);
-  font-family: var(--text);
-  font-size: 1.125rem;
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-}
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--text); font-size: 1.0625rem; line-height: 1.55; -webkit-font-smoothing: antialiased; }
 a { color: inherit; text-decoration-color: var(--rule-strong); text-underline-offset: 0.2em; }
 a:hover { text-decoration-color: var(--accent); }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+.wrap { max-width: 1060px; margin: 0 auto; padding: clamp(28px, 5vw, 56px) clamp(20px, 5vw, 48px) 56px; }
 
-.wrap { max-width: 1080px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px) 56px; }
-
-/* header */
-.top { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: baseline; padding: 28px 0 0; }
-.wordmark { font-family: var(--display); font-weight: 700; font-size: 1.125rem; letter-spacing: -0.01em; text-decoration: none; }
-.top nav { display: flex; gap: 20px; font-size: 1rem; }
-.top nav a { color: var(--slate); text-decoration: none; }
-.top nav a:hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); }
-
-/* hero */
-.hero { padding: clamp(48px, 9vw, 96px) 0 clamp(40px, 6vw, 64px); }
-.avail { display: inline-flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 500; font-size: 1rem; margin: 0 0 24px; }
+/* masthead */
+.mast { display: grid; gap: 16px 40px; align-items: end; }
+@media (min-width: 820px) { .mast { grid-template-columns: 1fr auto; } }
+h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2.5rem, 6.5vw, 4.5rem); line-height: 1; letter-spacing: -0.04em; margin: 0; }
+.role { font-family: var(--display); font-weight: 600; font-size: clamp(1.125rem, 2.4vw, 1.5rem); letter-spacing: -0.015em; margin: 10px 0 0; }
+.role span { color: var(--slate); font-weight: 500; }
+.contact { display: grid; gap: 4px; font-family: var(--display); font-weight: 500; font-size: 1rem; }
+@media (min-width: 820px) { .contact { text-align: right; } }
+.contact a { text-decoration: none; }
+.contact a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
+.avail { display: flex; align-items: center; gap: 10px; margin: 20px 0 0; font-family: var(--display); font-weight: 500; font-size: 1rem; }
 .avail::before { content: ""; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--go); box-shadow: 0 0 0 4px color-mix(in srgb, var(--go) 22%, transparent); }
-h1 {
-  font-family: var(--display);
-  font-weight: 800;
-  font-size: clamp(2.5rem, 7.4vw, 5.25rem);
-  line-height: 1.03;
-  letter-spacing: -0.04em;
-  margin: 0;
-  max-width: 14ch;
-  text-wrap: balance;
+
+.profile { max-width: 52em; margin: 24px 0 0; font-size: 1.1875rem; line-height: 1.5; }
+
+/* impact strip: the one memorable element */
+.impact { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); border-top: 2px solid var(--ink); }
+.impact li { padding: 18px 16px 18px 0; border-bottom: 1px solid var(--rule); }
+.impact li:last-child { grid-column: 1 / -1; }
+@media (min-width: 900px) {
+  .impact { grid-template-columns: repeat(5, 1fr); }
+  .impact li { padding: 20px 16px 20px 0; border-bottom: 0; border-right: 1px solid var(--rule); padding-left: 16px; }
+  .impact li:first-child { padding-left: 0; }
+  .impact li:last-child { grid-column: auto; border-right: 0; }
 }
-.lede { max-width: 34em; margin: 24px 0 0; font-size: 1.3125rem; line-height: 1.5; }
-.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
-.btn {
-  display: inline-block; font-family: var(--display); font-weight: 600; font-size: 1.0625rem;
-  padding: 13px 22px; border-radius: 6px; text-decoration: none; border: 2px solid var(--accent);
-}
-.btn.primary { background: var(--accent); color: var(--on-accent); }
-.btn.primary:hover { filter: brightness(1.08); }
-.btn.ghost { color: var(--ink); border-color: var(--rule-strong); }
-.btn.ghost:hover { border-color: var(--accent); }
+.impact b { display: block; font-family: var(--display); font-weight: 800; font-size: clamp(1.75rem, 3.4vw, 2.375rem); letter-spacing: -0.035em; line-height: 1.05; color: var(--accent); }
+.impact span { display: block; margin-top: 6px; font-size: 0.9375rem; line-height: 1.35; color: var(--slate); }
 
-/* before / after: the one memorable element */
-.shift { width: 100%; border-collapse: collapse; margin: 0; }
-.shift thead th { font-family: var(--display); font-weight: 600; font-size: 1rem; color: var(--slate); text-align: left; padding: 0 0 10px; }
-.shift tbody th, .shift tbody td { text-align: left; vertical-align: baseline; padding: 20px 16px 20px 0; border-top: 1px solid var(--rule); }
-.shift tbody th { font-family: var(--display); font-weight: 600; font-size: 1.125rem; width: 34%; }
-.before { font-family: var(--display); font-weight: 500; font-size: clamp(1.25rem, 2.6vw, 1.75rem); letter-spacing: -0.02em; color: var(--slate); }
-.after { font-family: var(--display); font-weight: 800; font-size: clamp(1.75rem, 4.4vw, 3rem); letter-spacing: -0.035em; line-height: 1.05; color: var(--accent); }
-.after small { display: block; margin-top: 4px; font-family: var(--text); font-weight: 400; font-size: 1rem; letter-spacing: 0; color: var(--slate); }
-.scale { margin: 28px 0 0; max-width: 40em; }
-.scale b { font-family: var(--display); font-weight: 700; }
+/* body grid */
+.cols { display: grid; gap: 8px 56px; margin-top: 8px; }
+@media (min-width: 900px) { .cols { grid-template-columns: minmax(0, 1fr) 300px; } }
+h2 { font-family: var(--display); font-weight: 700; font-size: 1.0625rem; letter-spacing: -0.005em; color: var(--slate); margin: 36px 0 14px; padding-top: 14px; border-top: 1px solid var(--rule); }
+.cols > div > h2:first-child { margin-top: 28px; }
 
-@media (max-width: 679px) {
-  .shift thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-  .shift tbody tr { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; padding: 20px 0; border-top: 1px solid var(--rule); }
-  .shift tbody th, .shift tbody td { display: block; padding: 0; border: 0; width: auto; }
-  .shift tbody th { grid-column: 1 / -1; }
-  .shift td::before { content: attr(data-label); display: block; font-family: var(--text); font-weight: 400; font-size: 0.9375rem; letter-spacing: 0; color: var(--slate); }
-}
+.job { margin: 0 0 26px; }
+.job header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 20px; align-items: baseline; }
+.job h3 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; letter-spacing: -0.02em; margin: 0; }
+.job h3 span { font-weight: 500; color: var(--slate); }
+.job .yrs { font-family: var(--display); font-weight: 600; color: var(--slate); white-space: nowrap; }
+.job ul { margin: 8px 0 0; padding: 0 0 0 1.1em; }
+.job li { margin: 0 0 6px; padding-left: 2px; max-width: 44em; }
+.job li::marker { color: var(--rule-strong); }
+.job b { font-weight: 600; }
 
-/* sections */
-.row { display: grid; gap: 20px 48px; padding: clamp(36px, 5vw, 56px) 0; border-top: 1px solid var(--rule); }
-@media (min-width: 780px) { .row { grid-template-columns: 190px 1fr; } .row > h2 { position: sticky; top: 24px; align-self: start; } }
-h2 { font-family: var(--display); font-weight: 700; font-size: 1.125rem; letter-spacing: -0.01em; margin: 0; color: var(--slate); }
+.side dl { margin: 0 0 4px; display: block; }
+.side dt { font-family: var(--display); font-weight: 600; font-size: 0.9375rem; margin-top: 12px; }
+.side dt:first-child { margin-top: 0; }
+.side dd { margin: 1px 0 0; font-size: 1rem; line-height: 1.45; }
+.side ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; font-size: 1rem; line-height: 1.4; }
+.side .yr { color: var(--slate); }
+.side b { font-family: var(--display); font-weight: 600; }
 
-.jobs { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
-.jobs li { display: grid; gap: 0 24px; }
-@media (min-width: 640px) { .jobs li { grid-template-columns: 1fr auto; } }
-.jobs b { font-family: var(--display); font-weight: 700; }
-.jobs .yrs { font-family: var(--display); font-weight: 600; color: var(--slate); white-space: nowrap; }
-.jobs .d { color: var(--slate); grid-column: 1; }
+.explore { display: grid; gap: 14px; }
+.explore p { margin: 0; max-width: 44em; }
+.explore b { font-family: var(--display); font-weight: 700; }
 
-dl.stack { margin: 0; display: grid; gap: 12px 32px; }
-@media (min-width: 640px) { dl.stack { grid-template-columns: 12em 1fr; } }
-dl.stack dt { font-family: var(--display); font-weight: 600; font-size: 1.0625rem; }
-dl.stack dd { margin: 0; }
-
-ul.plain { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-ul.plain li { max-width: 40em; }
-ul.plain b { font-family: var(--display); font-weight: 700; }
-.yr { color: var(--slate); }
-.row p { margin: 0; max-width: 36em; }
-.thoughts { display: grid; gap: 28px; }
-.thoughts h3 { font-family: var(--display); font-weight: 700; font-size: 1.1875rem; letter-spacing: -0.01em; margin: 0 0 6px; }
-.cta-block .actions { margin-top: 24px; }
+.foot { margin-top: 36px; padding-top: 18px; border-top: 2px solid var(--ink); display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: baseline; font-family: var(--display); font-weight: 500; }
+.btn { display: inline-block; font-family: var(--display); font-weight: 600; font-size: 1rem; padding: 11px 20px; border-radius: 6px; text-decoration: none; background: var(--accent); color: var(--on-accent); }
+.btn:hover { filter: brightness(1.08); }
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 @media print {
   :root { --bg: #fff; --ink: #000; --slate: #444; --rule: #ccc; --rule-strong: #999; --accent: #1b2bb8; --on-accent: #fff; }
-  body { font-size: 11pt; }
-  .top nav, .actions { display: none; }
-  .hero { padding: 24px 0; }
-  h1 { font-size: 28pt; }
-  .row { padding: 16px 0; break-inside: avoid; }
-  .row > h2 { position: static; }
+  body { font-size: 10pt; line-height: 1.4; }
+  .wrap { padding: 0; max-width: none; }
+  .foot, .avail::before { display: none; }
+  h1 { font-size: 30pt; }
+  .job { break-inside: avoid; }
 }
 </style>
 </head>
 <body>
 <div class="wrap">
 
-  <header class="top">
-    <a class="wordmark" href="#top">Kristiyan Ivanov</a>
-    <nav aria-label="Profiles">
-      <a href="https://www.linkedin.com/in/ivanov-kristiyan/">LinkedIn</a>
-      <a href="https://github.com/kivnv">GitHub</a>
-      <a href="mailto:hsin0@proton.me">Email</a>
+  <header class="mast">
+    <div>
+      <h1>Kristiyan Ivanov</h1>
+      <p class="role">Senior DevOps Engineer <span>· Azure · Kubernetes · GitOps · DevSecOps · 7+ years</span></p>
+    </div>
+    <div class="contact">
+      <a href="mailto:hsin0@proton.me">hsin0@proton.me</a>
+      <a href="https://www.linkedin.com/in/ivanov-kristiyan/">linkedin.com/in/ivanov-kristiyan</a>
+      <a href="https://github.com/kivnv">github.com/kivnv</a>
       <!-- TODO: add Twitter/X link here -->
-    </nav>
+    </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <p class="avail">Open to remote B2B and freelance contracts</p>
-      <h1>From monthly releases to several deploys a day.</h1>
-      <p class="lede">Senior DevOps engineer. I build secure delivery platforms on Azure and Kubernetes. 7+ years across DevOps and security.</p>
-      <div class="actions">
-        <a class="btn primary" href="mailto:hsin0@proton.me?subject=DevOps%20contract">Email me</a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/ivanov-kristiyan/">View LinkedIn</a>
+  <p class="avail">Open to remote B2B and freelance contracts, and to management roles.</p>
+
+  <p class="profile">Security-first DevOps engineer. I started in a SOC at IBM and still build that way: ransomware-aware design, NIS2-aligned practices, Kubernetes monitored with Wiz, and secrets management, pipeline permissions and least privilege as defaults, not afterthoughts. I want my work to land directly in the product and with its users, and I like to punch above my weight.</p>
+
+  <ul class="impact" aria-label="Measured impact">
+    <li><b>Several a day</b><span>production deploys, from 1–2 a month</span></li>
+    <li><b>1,500</b><span>critical vulnerabilities, from 160,000 (99% fewer)</span></li>
+    <li><b>15,000</b><span>high vulnerabilities, from 5,000,000 (99.7% fewer)</span></li>
+    <li><b>Months</b><span>to fully onboard, from years</span></li>
+    <li><b>120</b><span>microservices with replicated databases</span></li>
+  </ul>
+
+  <div class="cols">
+    <div>
+      <h2>Experience</h2>
+
+      <article class="job">
+        <header><h3>DevOps Engineer <span>· ICT Strypes</span></h3><span class="yrs">3+ years</span></header>
+        <ul>
+          <li>Own CI/CD end to end on Azure DevOps: pipeline design, branching strategy, PR gates, release management. <b>Reusable pipeline templates cut new-project onboarding from days to hours.</b></li>
+          <li>Run AKS and Azure Container Apps in production. GitOps delivery with ArgoCD and Flux, Helm-managed charts, strict environment parity from dev to prod.</li>
+          <li>Introduced trunk-based development with Unleash feature flags, <b>decoupling deployment from release</b> so teams ship continuously without exposing unfinished work.</li>
+          <li>Built security into the pipeline: dependency scanning, secret detection and infrastructure validation on every PR.</li>
+          <li>Cross-team DevOps anchor for developers, QA, PMs and product owners: backlog refinement, acceptance criteria, deployment-frequency tracking, incident response.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <header><h3>DevOps Engineer <span>· Software Group</span></h3><span class="yrs">3+ years</span></header>
+        <ul>
+          <li>Moved teams from manual deployments to Azure DevOps and Jenkins. <b>Set branching and PR standards across six squads.</b></li>
+          <li>Terraform for all Azure infrastructure (App Services, SQL, Key Vault, Storage, Cosmos DB): version-controlled, environment parity enforced, no snowflake configs.</li>
+          <li>Kubernetes and Docker Swarm workloads with promotion pipelines and defined rollbacks. <b>Cut deployment incidents</b> by building deployment tracking into the release process.</li>
+          <li>Observability with Elasticsearch and Jaeger tracing plus Azure Monitor. Ran PostgreSQL, MySQL, MongoDB, Cosmos DB, Redis and RabbitMQ across client environments.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <header><h3>Senior Security Engineer <span>· IBM</span></h3><span class="yrs">3+ years</span></header>
+        <ul>
+          <li>SOC operations for enterprise clients on IBM QRadar and QRadar Advisor with Watson: event triage, threat investigation, vulnerability remediation at scale.</li>
+          <li>Translated technical risk into business decisions for PMs and client executives. Mentored junior engineers.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <header><h3>Technical Support Engineer <span>· Tek Experts</span></h3><span class="yrs">2+ years</span></header>
+        <ul>
+          <li>Enterprise software escalations under client SLAs.</li>
+        </ul>
+      </article>
+
+      <h2>Exploring</h2>
+      <div class="explore">
+        <p><b>Agents need checks, not a catchphrase.</b> Following Lauren Tan (<a href="https://x.com/poteto">@poteto</a>): "software factory" has become too vague to help. Push agent judgment into deterministic checks (types, lint rules, tests, runtime verification), keep rules and skills for what tools cannot decide, and eval them. Pipelines are where those checks run.</p>
+        <p><b>Post-quantum cryptography.</b> NIST finalized ML-KEM, ML-DSA and SLH-DSA in 2024, and data captured today can be decrypted later. First step for a platform team: inventory where cryptography lives (TLS, certificates, signing, key vaults) and make it swappable.</p>
       </div>
-    </section>
+    </div>
 
-    <section class="row" aria-labelledby="h-results">
-      <h2 id="h-results">Results</h2>
-      <div>
-        <table class="shift">
-          <thead><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
-          <tbody>
-            <tr>
-              <th scope="row">Production deploys</th>
-              <td class="before" data-label="Before">1–2 a month</td>
-              <td class="after" data-label="After">Several a day</td>
-            </tr>
-            <tr>
-              <th scope="row">Critical vulnerabilities</th>
-              <td class="before" data-label="Before">160,000</td>
-              <td class="after" data-label="After">1,500<small>99% fewer</small></td>
-            </tr>
-            <tr>
-              <th scope="row">High vulnerabilities</th>
-              <td class="before" data-label="Before">5,000,000</td>
-              <td class="after" data-label="After">15,000<small>99.7% fewer</small></td>
-            </tr>
-            <tr>
-              <th scope="row">Time to fully onboard</th>
-              <td class="before" data-label="Before">Years</td>
-              <td class="after" data-label="After">Months</td>
-            </tr>
-          </tbody>
-        </table>
-        <p class="scale"><b>Scale:</b> 120 microservices with replicated databases.</p>
-      </div>
-    </section>
-
-    <section class="row" aria-labelledby="h-exp">
-      <h2 id="h-exp">Experience</h2>
-      <ul class="jobs">
-        <li><span><b>DevOps Engineer</b>, ICT Strypes</span><span class="yrs">3+ years</span><span class="d">CI/CD, GitOps and production AKS, end to end.</span></li>
-        <li><span><b>DevOps Engineer</b>, Software Group</span><span class="yrs">3+ years</span><span class="d">Moved six squads from manual deploys to pipelines. Terraform on Azure.</span></li>
-        <li><span><b>Senior Security Engineer</b>, IBM</span><span class="yrs">3+ years</span><span class="d">SOC operations on QRadar for enterprise clients.</span></li>
-        <li><span><b>Technical Support Engineer</b>, Tek Experts</span><span class="yrs">2+ years</span><span class="d">Enterprise escalations under client SLAs.</span></li>
-      </ul>
-    </section>
-
-    <section class="row" aria-labelledby="h-stack">
-      <h2 id="h-stack">Stack</h2>
-      <dl class="stack">
-        <dt>Cloud and IaC</dt><dd>Azure, AKS, Container Apps, Terraform</dd>
-        <dt>Delivery</dt><dd>Azure DevOps, Jenkins, ArgoCD, Flux, Helm, Unleash, Claude, CodeRabbit</dd>
-        <dt>Security and monitoring</dt><dd>Wiz, IBM QRadar, Azure Monitor, Jaeger, Elasticsearch</dd>
-        <dt>Data</dt><dd>PostgreSQL, MySQL, MongoDB, Cosmos DB, Redis, RabbitMQ</dd>
+    <aside class="side">
+      <h2>Skills</h2>
+      <dl>
+        <dt>Cloud and IaC</dt><dd>Azure, AKS, Azure Container Apps, Terraform</dd>
+        <dt>Delivery and GitOps</dt><dd>Azure DevOps, Jenkins, ArgoCD, Flux, Helm, Unleash</dd>
+        <dt>Containers</dt><dd>Kubernetes, Docker, Docker Swarm</dd>
+        <dt>Data and messaging</dt><dd>PostgreSQL, MySQL, MongoDB, Cosmos DB, Redis, RabbitMQ</dd>
+        <dt>Observability</dt><dd>Azure Monitor, Application Insights, Jaeger, Elasticsearch</dd>
+        <dt>Security</dt><dd>Wiz, IBM QRadar, NIS2, secrets management, least privilege</dd>
+        <dt>AI-assisted engineering</dt><dd>Claude, CodeRabbit</dd>
       </dl>
-    </section>
 
-    <section class="row" aria-labelledby="h-cred">
-      <h2 id="h-cred">Credentials</h2>
-      <ul class="plain">
-        <li><b>Red Hat</b> Certified Specialist in OpenShift Administration (EX280) <span class="yr">2021</span></li>
-        <li><b>Red Hat</b> Certified System Administrator (EX200) <span class="yr">2020</span></li>
-        <li>BA Public Relations and Applied Communication, St. Cyril and St. Methodius University</li>
-        <li>English fluent. German good working knowledge.</li>
+      <h2>Certifications</h2>
+      <ul>
+        <li><b>Red Hat Certified Specialist in OpenShift Administration</b> (EX280) <span class="yr">2021</span></li>
+        <li><b>Red Hat Certified System Administrator</b> (EX200) <span class="yr">2020</span></li>
       </ul>
-    </section>
 
-    <section class="row" aria-labelledby="h-watch">
-      <h2 id="h-watch">Exploring</h2>
-      <div class="thoughts">
-        <article>
-          <h3>Software factories, made concrete</h3>
-          <p>Lauren Tan (<a href="https://x.com/poteto">@poteto</a>) argues the term has become too vague to be useful. Her alternative: move agent judgment into deterministic checks (types, lint rules, tests, formal methods, runtime verification) and keep rules and skills for what tools cannot decide, backed by evals. Pipelines are where those checks run.</p>
-        </article>
-        <article>
-          <h3>Post-quantum cryptography</h3>
-          <p>NIST finalized its first standards in 2024: ML-KEM for key establishment, ML-DSA and SLH-DSA for signatures. Encrypted data captured today can be decrypted later, so long-lived secrets come first. For a platform team the first step is an inventory of where cryptography lives (TLS, certificates, signing, key vaults), then making it swappable.</p>
-        </article>
-      </div>
-    </section>
+      <h2>Education</h2>
+      <ul>
+        <li><b>BA Public Relations and Applied Communication</b><br>St. Cyril and St. Methodius University</li>
+      </ul>
 
-    <section class="row cta-block" aria-labelledby="h-work">
-      <h2 id="h-work">Contact</h2>
-      <div>
-        <p>Available for remote B2B and freelance work: platforms, GitOps, Kubernetes operations and DevSecOps.</p>
-        <div class="actions">
-          <a class="btn primary" href="mailto:hsin0@proton.me?subject=DevOps%20contract">hsin0@proton.me</a>
-          <a class="btn ghost" href="https://www.linkedin.com/in/ivanov-kristiyan/">LinkedIn</a>
-        </div>
-      </div>
-    </section>
-  </main>
+      <h2>Languages</h2>
+      <ul>
+        <li>English: fluent</li>
+        <li>German: good working knowledge</li>
+      </ul>
+    </aside>
+  </div>
+
+  <div class="foot">
+    <a class="btn" href="mailto:hsin0@proton.me?subject=DevOps%20contract">Email me</a>
+    <span>Remote B2B and freelance DevOps: platforms, GitOps, Kubernetes, DevSecOps.</span>
+  </div>
 </div>
 </body>
 </html>

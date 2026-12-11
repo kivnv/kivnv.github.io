@@ -1,12 +1,12 @@
 # Kristiyan Ivanov
 
-**Senior DevOps engineer. From monthly releases to several deploys a day.**
+**Senior DevOps Engineer** · Azure · Kubernetes · GitOps · DevSecOps · 7+ years
 
-Azure · Kubernetes · GitOps · DevSecOps · Open to remote B2B and freelance contracts
+Remote B2B and freelance contracts, and management roles · [Site](https://kivnv.github.io) · [LinkedIn](https://www.linkedin.com/in/ivanov-kristiyan/) · [Email](mailto:hsin0@proton.me)
 
-[Portfolio site](https://kivnv.github.io) · [LinkedIn](https://www.linkedin.com/in/ivanov-kristiyan/) · [Email](mailto:hsin0@proton.me)
+Security-first DevOps engineer. I started in a SOC at IBM and still build that way: ransomware-aware design, NIS2-aligned practices, Kubernetes monitored with Wiz, and secrets management, pipeline permissions and least privilege as defaults.
 
-## Results
+## Impact
 
 | Metric | Before | After |
 |---|---|---|
@@ -19,23 +19,37 @@ Scale: 120 microservices with replicated databases.
 
 ## Experience
 
-- **DevOps Engineer, ICT Strypes** (3+ years): CI/CD end to end, AKS and Container Apps in production, GitOps with ArgoCD, Flux and Helm.
-- **DevOps Engineer, Software Group** (3+ years): Terraform on Azure, Kubernetes and Docker Swarm, Jaeger and Elasticsearch tracing, client databases and queues.
-- **Senior Security Engineer, IBM** (3+ years): SOC operations on IBM QRadar for enterprise clients.
-- **Technical Support Engineer, Tek Experts** (2+ years): enterprise escalations under client SLAs.
+**DevOps Engineer, ICT Strypes** (3+ years)
+- Own CI/CD end to end on Azure DevOps. Reusable pipeline templates cut new-project onboarding from days to hours.
+- Run AKS and Azure Container Apps in production with GitOps (ArgoCD, Flux, Helm) and strict dev-to-prod parity.
+- Introduced trunk-based development with Unleash feature flags, decoupling deployment from release.
+- Dependency scanning, secret detection and infrastructure validation on every PR.
+- Cross-team DevOps anchor: backlog refinement, deployment-frequency tracking, incident response.
 
-## Stack
+**DevOps Engineer, Software Group** (3+ years)
+- Moved teams from manual deployments to Azure DevOps and Jenkins; set standards across six squads.
+- Terraform for all Azure infrastructure, with environment parity enforced.
+- Kubernetes and Docker Swarm with promotion pipelines and defined rollbacks; cut deployment incidents via deployment tracking.
+- Elasticsearch and Jaeger tracing, Azure Monitor; PostgreSQL, MySQL, MongoDB, Cosmos DB, Redis, RabbitMQ across client environments.
 
-Azure, AKS, Container Apps, Terraform · Azure DevOps, Jenkins, ArgoCD, Flux, Helm, Unleash · Kubernetes, Docker, Docker Swarm · PostgreSQL, MySQL, MongoDB, Cosmos DB, Redis, RabbitMQ · Azure Monitor, Application Insights, Jaeger, Elasticsearch · Wiz, IBM QRadar · Claude, CodeRabbit
+**Senior Security Engineer, IBM** (3+ years)
+- SOC operations on IBM QRadar and QRadar Advisor with Watson for enterprise clients; translated risk for executives; mentored juniors.
 
-## Credentials
+**Technical Support Engineer, Tek Experts** (2+ years)
+- Enterprise software escalations under client SLAs.
 
-- Red Hat Certified Specialist in OpenShift Administration (EX280), earned 2021
-- Red Hat Certified System Administrator (EX200), earned 2020
+## Skills
+
+Azure, AKS, Container Apps, Terraform · Azure DevOps, Jenkins, ArgoCD, Flux, Helm, Unleash · Kubernetes, Docker, Docker Swarm · PostgreSQL, MySQL, MongoDB, Cosmos DB, Redis, RabbitMQ · Azure Monitor, Application Insights, Jaeger, Elasticsearch · Wiz, IBM QRadar, NIS2 · Claude, CodeRabbit
+
+## Certifications and education
+
+- Red Hat Certified Specialist in OpenShift Administration (EX280), 2021
+- Red Hat Certified System Administrator (EX200), 2020
 - BA Public Relations and Applied Communication, St. Cyril and St. Methodius University
 - English fluent, German good working knowledge
 
 ## Exploring
 
-- **Software factories, made concrete:** following Lauren Tan ([@poteto](https://x.com/poteto)), who argues for pushing agent judgment into deterministic checks (types, lint rules, tests, runtime verification) and evaluating the rules and skills that remain.
-- **Post-quantum cryptography:** NIST's 2024 standards (ML-KEM, ML-DSA, SLH-DSA), starting with an inventory of where cryptography lives and making it swappable.
+- **Agents need checks, not a catchphrase:** following Lauren Tan ([@poteto](https://x.com/poteto)): push agent judgment into deterministic checks and eval the rest.
+- **Post-quantum cryptography:** NIST's ML-KEM, ML-DSA and SLH-DSA (2024); inventory where cryptography lives and make it swappable.
