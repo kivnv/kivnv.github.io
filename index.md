@@ -31,23 +31,22 @@ I build delivery pipelines that ship fast and stay secure. 7+ years in DevOps, a
 
 ## Experience
 
-**DevOps Engineer, ICT Strypes**
+**DevOps Engineer, ICT Strypes** · 3+ years
 Own CI/CD end to end and run production AKS. Cross-team DevOps anchor for developers, QA, PMs and product owners: backlog refinement, deployment-frequency tracking, incident response.
 
-**DevOps Engineer, Software Group**
+**DevOps Engineer, Software Group** · 3+ years
 Moved teams off manual deployments onto Azure DevOps and Jenkins, setting branching and PR standards across six squads. Built the Terraform, observability (Jaeger, Azure Monitor) and database foundations for client environments.
 
-**Senior Security Engineer, IBM**
+**Senior Security Engineer, IBM** · 3+ years
 SOC operations on IBM QRadar for enterprise clients: threat investigation and remediation at scale. Translated technical risk into business decisions for executives and mentored junior engineers.
 
-**Technical Support Engineer, Tek Experts**
+**Technical Support Engineer, Tek Experts** · 2+ years
 Enterprise escalations under client SLAs.
-
-<!-- TODO: add dates to each role -->
 
 ## Certifications
 
-- **Red Hat Certified** · Certificate ID `200-159-929`
+- **Red Hat Certified Specialist in OpenShift Administration (EX280)**: earned 2021
+- **Red Hat Certified System Administrator (EX200)**: earned 2020
 
 ## Education & languages
 
