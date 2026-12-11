@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kristiyan Ivanov, Senior DevOps Engineer (remote, B2B and freelance)</title>
-<meta name="description" content="Senior DevOps engineer on Azure and Kubernetes. GitOps, CI/CD and DevSecOps for teams that want fast, secure, uneventful releases. Available for remote B2B and freelance contracts.">
+<meta name="description" content="Senior DevOps engineer on Azure and Kubernetes. From 1-2 releases a month to several a day, with 99% fewer critical vulnerabilities. Available for remote B2B and freelance contracts.">
 <meta name="theme-color" content="#f3f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="Kristiyan Ivanov, Senior DevOps Engineer">
-<meta property="og:description" content="I make software releases fast, secure and uneventful. Available for remote B2B and freelance contracts.">
+<meta property="og:description" content="From 1-2 releases a month to several deploys a day. Available for remote B2B and freelance contracts.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,7 +54,7 @@ a { color: inherit; text-decoration-color: var(--rule-strong); text-underline-of
 a:hover { text-decoration-color: var(--accent); }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 
-.wrap { max-width: 1080px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px); }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px) 56px; }
 
 /* header */
 .top { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: baseline; padding: 28px 0 0; }
@@ -64,21 +64,21 @@ a:hover { text-decoration-color: var(--accent); }
 .top nav a:hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); }
 
 /* hero */
-.hero { padding: clamp(56px, 10vw, 112px) 0 clamp(48px, 8vw, 88px); }
-.avail { display: inline-flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 500; font-size: 1rem; margin: 0 0 28px; }
-.avail::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--go); box-shadow: 0 0 0 4px color-mix(in srgb, var(--go) 22%, transparent); }
+.hero { padding: clamp(48px, 9vw, 96px) 0 clamp(40px, 6vw, 64px); }
+.avail { display: inline-flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 500; font-size: 1rem; margin: 0 0 24px; }
+.avail::before { content: ""; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--go); box-shadow: 0 0 0 4px color-mix(in srgb, var(--go) 22%, transparent); }
 h1 {
   font-family: var(--display);
   font-weight: 800;
-  font-size: clamp(2.5rem, 7.4vw, 5.5rem);
-  line-height: 1.02;
+  font-size: clamp(2.5rem, 7.4vw, 5.25rem);
+  line-height: 1.03;
   letter-spacing: -0.04em;
   margin: 0;
-  max-width: 15ch;
+  max-width: 14ch;
   text-wrap: balance;
 }
-.lede { max-width: 38em; margin: 28px 0 0; font-size: 1.3125rem; line-height: 1.55; color: var(--ink); }
-.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+.lede { max-width: 34em; margin: 24px 0 0; font-size: 1.3125rem; line-height: 1.5; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
 .btn {
   display: inline-block; font-family: var(--display); font-weight: 600; font-size: 1.0625rem;
   padding: 13px 22px; border-radius: 6px; text-decoration: none; border: 2px solid var(--accent);
@@ -88,85 +88,57 @@ h1 {
 .btn.ghost { color: var(--ink); border-color: var(--rule-strong); }
 .btn.ghost:hover { border-color: var(--accent); }
 
-/* pipeline: the one memorable element */
-.pipe-wrap { margin-top: clamp(48px, 8vw, 80px); }
-.pipe { list-style: none; margin: 0; padding: 0; display: grid; }
-.pipe li { position: relative; display: grid; grid-template-columns: 28px 1fr; column-gap: 16px; padding-bottom: 26px; }
-.pipe li:last-child { padding-bottom: 0; }
-.node {
-  position: relative; z-index: 2; width: 28px; height: 28px; border-radius: 50%;
-  background: var(--accent); border: 2px solid var(--accent); color: var(--on-accent);
-  display: grid; place-items: center;
-  animation: pass .35s ease-out both; animation-delay: calc(var(--i) * .55s + .5s);
-}
-.node svg { width: 14px; height: 14px; }
-.pipe li:not(:last-child)::after, .pipe li:not(:last-child)::before {
-  content: ""; position: absolute; z-index: 1; left: 13px; top: 28px; bottom: 0; width: 2px;
-}
-.pipe li:not(:last-child)::after { background: var(--rule-strong); }
-.pipe li:not(:last-child)::before {
-  background: var(--accent); z-index: 2; transform-origin: top;
-  animation: growY .4s ease-out both; animation-delay: calc(var(--i) * .55s + .75s);
-}
-.pipe strong { display: block; font-family: var(--display); font-weight: 700; font-size: 1.0625rem; line-height: 1.25; }
-.pipe .sub { display: block; color: var(--slate); font-size: 1rem; line-height: 1.4; margin-top: 2px; }
-.pipe-note { margin: 28px 0 0; color: var(--slate); font-size: 1rem; max-width: 44em; }
+/* before / after: the one memorable element */
+.shift { width: 100%; border-collapse: collapse; margin: 0; }
+.shift thead th { font-family: var(--display); font-weight: 600; font-size: 1rem; color: var(--slate); text-align: left; padding: 0 0 10px; }
+.shift tbody th, .shift tbody td { text-align: left; vertical-align: baseline; padding: 20px 16px 20px 0; border-top: 1px solid var(--rule); }
+.shift tbody th { font-family: var(--display); font-weight: 600; font-size: 1.125rem; width: 34%; }
+.before { font-family: var(--display); font-weight: 500; font-size: clamp(1.25rem, 2.6vw, 1.75rem); letter-spacing: -0.02em; color: var(--slate); }
+.after { font-family: var(--display); font-weight: 800; font-size: clamp(1.75rem, 4.4vw, 3rem); letter-spacing: -0.035em; line-height: 1.05; color: var(--accent); }
+.after small { display: block; margin-top: 4px; font-family: var(--text); font-weight: 400; font-size: 1rem; letter-spacing: 0; color: var(--slate); }
+.scale { margin: 28px 0 0; max-width: 40em; }
+.scale b { font-family: var(--display); font-weight: 700; }
 
-@keyframes pass { from { background: var(--bg); border-color: var(--rule-strong); color: transparent; } }
-@keyframes growY { from { transform: scaleY(0); } }
-@keyframes growX { from { transform: scaleX(0); } }
-
-@media (min-width: 780px) {
-  .pipe { grid-template-columns: repeat(5, 1fr); }
-  .pipe li { display: block; padding: 0 22px 0 0; }
-  .pipe li:not(:last-child)::after, .pipe li:not(:last-child)::before { left: 28px; right: 0; top: 13px; bottom: auto; width: auto; height: 2px; }
-  .pipe li:not(:last-child)::before { transform-origin: left; animation-name: growX; }
-  .pipe .txt { margin-top: 16px; }
+@media (max-width: 679px) {
+  .shift thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .shift tbody tr { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; padding: 20px 0; border-top: 1px solid var(--rule); }
+  .shift tbody th, .shift tbody td { display: block; padding: 0; border: 0; width: auto; }
+  .shift tbody th { grid-column: 1 / -1; }
+  .shift td::before { content: attr(data-label); display: block; font-family: var(--text); font-weight: 400; font-size: 0.9375rem; letter-spacing: 0; color: var(--slate); }
 }
 
 /* sections */
-.row { display: grid; gap: 20px 48px; padding: clamp(40px, 6vw, 64px) 0; border-top: 1px solid var(--rule); }
+.row { display: grid; gap: 20px 48px; padding: clamp(36px, 5vw, 56px) 0; border-top: 1px solid var(--rule); }
 @media (min-width: 780px) { .row { grid-template-columns: 190px 1fr; } .row > h2 { position: sticky; top: 24px; align-self: start; } }
 h2 { font-family: var(--display); font-weight: 700; font-size: 1.125rem; letter-spacing: -0.01em; margin: 0; color: var(--slate); }
-h3 { font-family: var(--display); font-weight: 700; font-size: 1.5rem; line-height: 1.2; letter-spacing: -0.02em; margin: 0; text-wrap: balance; }
-.row p { margin: 0; }
 
-.result + .result { margin-top: 36px; padding-top: 36px; border-top: 1px solid var(--rule); }
-.result p { margin-top: 8px; max-width: 36em; }
-.where { color: var(--slate); }
+.jobs { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.jobs li { display: grid; gap: 0 24px; }
+@media (min-width: 640px) { .jobs li { grid-template-columns: 1fr auto; } }
+.jobs b { font-family: var(--display); font-weight: 700; }
+.jobs .yrs { font-family: var(--display); font-weight: 600; color: var(--slate); white-space: nowrap; }
+.jobs .d { color: var(--slate); grid-column: 1; }
 
-.job { display: grid; gap: 4px 24px; }
-@media (min-width: 640px) { .job { grid-template-columns: 1fr auto; } .job p { grid-column: 1; } }
-.job + .job { margin-top: 28px; }
-.job h3 { font-size: 1.25rem; }
-.job .yrs { font-family: var(--display); font-weight: 600; color: var(--slate); white-space: nowrap; }
-.job p { max-width: 36em; }
-
-dl.stack { margin: 0; display: grid; gap: 14px 32px; }
-@media (min-width: 640px) { dl.stack { grid-template-columns: 11em 1fr; } }
+dl.stack { margin: 0; display: grid; gap: 12px 32px; }
+@media (min-width: 640px) { dl.stack { grid-template-columns: 12em 1fr; } }
 dl.stack dt { font-family: var(--display); font-weight: 600; font-size: 1.0625rem; }
 dl.stack dd { margin: 0; }
 
-ul.plain { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; }
+ul.plain { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 ul.plain li { max-width: 40em; }
 ul.plain b { font-family: var(--display); font-weight: 700; }
 .yr { color: var(--slate); }
+.row p { margin: 0; max-width: 36em; }
+.cta-block .actions { margin-top: 24px; }
 
-.cta-block p { max-width: 36em; }
-.cta-block .actions { margin-top: 28px; }
-.mail { display: block; margin-top: 20px; font-family: var(--display); font-weight: 600; font-size: 1.125rem; }
-
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; }
-}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 @media print {
   :root { --bg: #fff; --ink: #000; --slate: #444; --rule: #ccc; --rule-strong: #999; --accent: #1b2bb8; --on-accent: #fff; }
   body { font-size: 11pt; }
-  .top nav, .actions, .pipe-wrap { display: none; }
+  .top nav, .actions { display: none; }
   .hero { padding: 24px 0; }
   h1 { font-size: 28pt; }
-  .row { padding: 18px 0; break-inside: avoid; }
+  .row { padding: 16px 0; break-inside: avoid; }
   .row > h2 { position: static; }
 }
 </style>
@@ -187,118 +159,95 @@ ul.plain b { font-family: var(--display); font-weight: 700; }
   <main id="top">
     <section class="hero">
       <p class="avail">Open to remote B2B and freelance contracts</p>
-      <h1>I make software releases fast, secure and uneventful.</h1>
-      <p class="lede">Senior DevOps engineer on Azure and Kubernetes, with 7+ years across DevOps and security. I started in a SOC at IBM, so every pipeline I build treats security as a default, not a review at the end.</p>
+      <h1>From monthly releases to several deploys a day.</h1>
+      <p class="lede">Senior DevOps engineer. I build secure delivery platforms on Azure and Kubernetes. 7+ years across DevOps and security.</p>
       <div class="actions">
         <a class="btn primary" href="mailto:hsin0@proton.me?subject=DevOps%20contract">Email me</a>
         <a class="btn ghost" href="https://www.linkedin.com/in/ivanov-kristiyan/">View LinkedIn</a>
-      </div>
-
-      <div class="pipe-wrap">
-        <ol class="pipe">
-          <li style="--i:0"><span class="node"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7"/></svg></span><div class="txt"><strong>Secret detection</strong><span class="sub">No credentials reach Git</span></div></li>
-          <li style="--i:1"><span class="node"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7"/></svg></span><div class="txt"><strong>Dependency scan</strong><span class="sub">Vulnerable packages stop here</span></div></li>
-          <li style="--i:2"><span class="node"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7"/></svg></span><div class="txt"><strong>Infrastructure checks</strong><span class="sub">Terraform validated before merge</span></div></li>
-          <li style="--i:3"><span class="node"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7"/></svg></span><div class="txt"><strong>GitOps deploy</strong><span class="sub">ArgoCD or Flux, same chart from dev to prod</span></div></li>
-          <li style="--i:4"><span class="node"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7"/></svg></span><div class="txt"><strong>Flagged release</strong><span class="sub">Unleash decides who sees it</span></div></li>
-        </ol>
-        <p class="pipe-note">The gates every change passes through in the pipelines I run. Deploying and releasing are separate decisions.</p>
       </div>
     </section>
 
     <section class="row" aria-labelledby="h-results">
       <h2 id="h-results">Results</h2>
       <div>
-        <article class="result">
-          <h3>New projects start in hours, not days.</h3>
-          <p>Built reusable Azure DevOps pipeline templates that every team shares. <span class="where">ICT Strypes</span></p>
-        </article>
-        <article class="result">
-          <h3>Teams ship continuously without exposing unfinished work.</h3>
-          <p>Introduced trunk-based development with Unleash feature flags, so deployment and release are no longer the same event. <span class="where">ICT Strypes</span></p>
-        </article>
-        <article class="result">
-          <h3>Six squads delivering the same way.</h3>
-          <p>Replaced manual deployments with Azure DevOps and Jenkins pipelines, and set the branching conventions and PR standards for all six. <span class="where">Software Group</span></p>
-        </article>
-        <article class="result">
-          <h3>Fewer deployment incidents.</h3>
-          <p>Every Azure resource in Terraform, environment promotion with defined rollbacks, and deployment tracking built into the release process. <span class="where">Software Group</span></p>
-        </article>
-        <article class="result">
-          <h3>Security on every change, not once a quarter.</h3>
-          <p>Dependency scanning, secret detection and infrastructure validation on every pull request, Kubernetes clusters monitored with Wiz, least-privilege access and secrets management by default, with practices aligned to NIS2.</p>
-        </article>
+        <table class="shift">
+          <thead><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+          <tbody>
+            <tr>
+              <th scope="row">Production deploys</th>
+              <td class="before" data-label="Before">1–2 a month</td>
+              <td class="after" data-label="After">Several a day</td>
+            </tr>
+            <tr>
+              <th scope="row">Critical vulnerabilities</th>
+              <td class="before" data-label="Before">160,000</td>
+              <td class="after" data-label="After">1,500<small>99% fewer</small></td>
+            </tr>
+            <tr>
+              <th scope="row">High vulnerabilities</th>
+              <td class="before" data-label="Before">5,000,000</td>
+              <td class="after" data-label="After">15,000<small>99.7% fewer</small></td>
+            </tr>
+            <tr>
+              <th scope="row">Time to fully onboard</th>
+              <td class="before" data-label="Before">Years</td>
+              <td class="after" data-label="After">Months</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="scale"><b>Scale:</b> 120 microservices with replicated databases.</p>
       </div>
     </section>
 
     <section class="row" aria-labelledby="h-exp">
       <h2 id="h-exp">Experience</h2>
-      <div>
-        <article class="job">
-          <h3>DevOps Engineer, ICT Strypes</h3><span class="yrs">3+ years</span>
-          <p>Own CI/CD end to end and run AKS and Azure Container Apps in production with GitOps. The DevOps anchor between developers, QA, PMs and product owners.</p>
-        </article>
-        <article class="job">
-          <h3>DevOps Engineer, Software Group</h3><span class="yrs">3+ years</span>
-          <p>Azure infrastructure in Terraform, Kubernetes and Docker Swarm workloads, tracing with Jaeger and Elasticsearch, and the databases and queues behind client environments.</p>
-        </article>
-        <article class="job">
-          <h3>Senior Security Engineer, IBM</h3><span class="yrs">3+ years</span>
-          <p>SOC operations for enterprise clients on IBM QRadar: triage, threat investigation and remediation at scale. Explained risk to executives and mentored junior engineers.</p>
-        </article>
-        <article class="job">
-          <h3>Technical Support Engineer, Tek Experts</h3><span class="yrs">2+ years</span>
-          <p>Enterprise software escalations under client SLAs.</p>
-        </article>
-      </div>
+      <ul class="jobs">
+        <li><span><b>DevOps Engineer</b>, ICT Strypes</span><span class="yrs">3+ years</span><span class="d">CI/CD, GitOps and production AKS, end to end.</span></li>
+        <li><span><b>DevOps Engineer</b>, Software Group</span><span class="yrs">3+ years</span><span class="d">Moved six squads from manual deploys to pipelines. Terraform on Azure.</span></li>
+        <li><span><b>Senior Security Engineer</b>, IBM</span><span class="yrs">3+ years</span><span class="d">SOC operations on QRadar for enterprise clients.</span></li>
+        <li><span><b>Technical Support Engineer</b>, Tek Experts</span><span class="yrs">2+ years</span><span class="d">Enterprise escalations under client SLAs.</span></li>
+      </ul>
     </section>
 
     <section class="row" aria-labelledby="h-stack">
       <h2 id="h-stack">Stack</h2>
       <dl class="stack">
         <dt>Cloud and IaC</dt><dd>Azure, AKS, Container Apps, Terraform</dd>
-        <dt>Delivery</dt><dd>Azure DevOps, Jenkins, ArgoCD, Flux, Helm, Unleash</dd>
-        <dt>Runtime</dt><dd>Kubernetes, Docker, Docker Swarm</dd>
-        <dt>Data and messaging</dt><dd>PostgreSQL, MySQL, MongoDB, Cosmos DB, Redis, RabbitMQ</dd>
-        <dt>Observability</dt><dd>Azure Monitor, Application Insights, Jaeger, Elasticsearch</dd>
-        <dt>Security</dt><dd>Wiz, IBM QRadar, secrets management, least privilege, NIS2</dd>
-        <dt>AI tooling</dt><dd>Claude, CodeRabbit</dd>
+        <dt>Delivery</dt><dd>Azure DevOps, Jenkins, ArgoCD, Flux, Helm, Unleash, Claude, CodeRabbit</dd>
+        <dt>Security and monitoring</dt><dd>Wiz, IBM QRadar, Azure Monitor, Jaeger, Elasticsearch</dd>
+        <dt>Data</dt><dd>PostgreSQL, MySQL, MongoDB, Cosmos DB, Redis, RabbitMQ</dd>
       </dl>
     </section>
 
     <section class="row" aria-labelledby="h-cred">
       <h2 id="h-cred">Credentials</h2>
       <ul class="plain">
-        <li><b>Red Hat Certified Specialist in OpenShift Administration</b> (EX280) <span class="yr">earned 2021</span></li>
-        <li><b>Red Hat Certified System Administrator</b> (EX200) <span class="yr">earned 2020</span></li>
-        <li><b>BA Public Relations and Applied Communication</b>, St. Cyril and St. Methodius University</li>
+        <li><b>Red Hat</b> Certified Specialist in OpenShift Administration (EX280) <span class="yr">2021</span></li>
+        <li><b>Red Hat</b> Certified System Administrator (EX200) <span class="yr">2020</span></li>
+        <li>BA Public Relations and Applied Communication, St. Cyril and St. Methodius University</li>
         <li>English fluent. German good working knowledge.</li>
       </ul>
     </section>
 
     <section class="row" aria-labelledby="h-watch">
-      <h2 id="h-watch">What I'm watching</h2>
+      <h2 id="h-watch">Exploring</h2>
       <ul class="plain">
-        <li><b>Software factories.</b> Agents that write and ship code are only as trustworthy as the pipeline that checks them. Tests, types, lint rules and policy gates are the safety harness.</li>
-        <li><b>Post-quantum cryptography.</b> NIST finalized its first standards in 2024: ML-KEM, ML-DSA and SLH-DSA. For a platform team the first job is an inventory of where cryptography lives, then making it swappable.</li>
-        <li><b>Supply chain security.</b> Signed artifacts and provenance as defaults, not extras.</li>
+        <li><b>Software factories:</b> AI agents shipping code, and the pipeline checks that keep them honest.</li>
+        <li><b>Post-quantum cryptography:</b> inventorying where crypto lives and making it swappable.</li>
       </ul>
     </section>
 
     <section class="row cta-block" aria-labelledby="h-work">
-      <h2 id="h-work">Work with me</h2>
+      <h2 id="h-work">Contact</h2>
       <div>
-        <p>Remote, on B2B or freelance terms. I take on CI/CD and GitOps platform builds, AKS and Kubernetes operations, DevSecOps hardening, and Terraform-based cloud infrastructure.</p>
+        <p>Available for remote B2B and freelance work: platforms, GitOps, Kubernetes operations and DevSecOps.</p>
         <div class="actions">
-          <a class="btn primary" href="mailto:hsin0@proton.me?subject=DevOps%20contract">Email me</a>
-          <a class="btn ghost" href="https://www.linkedin.com/in/ivanov-kristiyan/">Message on LinkedIn</a>
+          <a class="btn primary" href="mailto:hsin0@proton.me?subject=DevOps%20contract">hsin0@proton.me</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/ivanov-kristiyan/">LinkedIn</a>
         </div>
-        <a class="mail" href="mailto:hsin0@proton.me">hsin0@proton.me</a>
       </div>
     </section>
   </main>
-
 </div>
 </body>
 </html>

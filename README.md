@@ -1,6 +1,6 @@
 # Kristiyan Ivanov
 
-**Senior DevOps engineer. I make software releases fast, secure and uneventful.**
+**Senior DevOps engineer. From monthly releases to several deploys a day.**
 
 Azure · Kubernetes · GitOps · DevSecOps · Open to remote B2B and freelance contracts
 
@@ -8,11 +8,14 @@ Azure · Kubernetes · GitOps · DevSecOps · Open to remote B2B and freelance c
 
 ## Results
 
-- New projects start in hours, not days, using reusable Azure DevOps pipeline templates shared by every team.
-- Teams ship continuously without exposing unfinished work: trunk-based development with Unleash feature flags.
-- Six squads deliver the same way after manual deployments were replaced with Azure DevOps and Jenkins pipelines.
-- Fewer deployment incidents through Terraform-managed Azure, defined rollbacks and built-in deployment tracking.
-- Security on every pull request: dependency scanning, secret detection and infrastructure validation, with Wiz monitoring Kubernetes.
+| Metric | Before | After |
+|---|---|---|
+| Production deploys | 1-2 a month | Several a day |
+| Critical vulnerabilities | 160,000 | 1,500 (99% fewer) |
+| High vulnerabilities | 5,000,000 | 15,000 (99.7% fewer) |
+| Time to fully onboard | Years | Months |
+
+Scale: 120 microservices with replicated databases.
 
 ## Experience
 
