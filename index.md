@@ -78,14 +78,9 @@ Remote, on B2B or freelance terms. Typical engagements:
 
 ---
 
-## AI news I follow
+## What I'm following
 
-Live posts from two people I read for AI and engineering news.
-
-<a class="twitter-timeline" data-height="500" data-dnt="true" href="https://twitter.com/poteto">Posts by @poteto</a>
-
-<a class="twitter-timeline" data-height="500" data-dnt="true" href="https://twitter.com/theo">Posts by @theo</a>
-
-<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-
-<sub>If the feeds don't load: [@poteto](https://twitter.com/poteto) · [@theo](https://twitter.com/theo)</sub>
+- **Software factories:** AI agents that write, test and ship code, and the pipelines, guardrails and deterministic checks that keep that output trustworthy.
+- **Post-quantum cryptography:** migrating to quantum-resistant keys and algorithms, starting with an inventory of where crypto lives and building for crypto-agility.
+- **Software supply chain security:** provenance, signed artifacts and SBOMs as defaults.
+- **AI in the delivery pipeline:** code review, incident response and platform tooling that make engineers faster without lowering the bar.
