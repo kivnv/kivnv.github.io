@@ -49,7 +49,8 @@ Azure, AKS, Container Apps, Terraform · Azure DevOps, Jenkins, ArgoCD, Flux, He
 - BA Public Relations and Applied Communication, St. Cyril and St. Methodius University
 - English fluent, German good working knowledge
 
-## Exploring
+## Where I'm ahead
 
-- **Agents need checks, not a catchphrase:** following Lauren Tan ([@poteto](https://x.com/poteto)): push agent judgment into deterministic checks and eval the rest.
-- **Post-quantum cryptography:** NIST's ML-KEM, ML-DSA and SLH-DSA (2024); inventory where cryptography lives and make it swappable.
+- **Post-quantum ready:** preparing workloads for post-quantum cryptography: inventory every use of crypto, make algorithms swappable, then adopt NIST's ML-KEM and ML-DSA. Matters most for finance and NIS2-regulated sectors.
+- **Agents governed by code, not prose:** following Lauren Tan ([@poteto](https://x.com/poteto)): if a type, lint or test can enforce a rule, it never goes in a prompt; the rest is kept short and proved with an A/B eval.
+- **Built for the person on call:** traceable changes, least-privilege access, fast rollback.
