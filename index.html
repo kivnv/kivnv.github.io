@@ -129,6 +129,8 @@ ul.plain li { max-width: 40em; }
 ul.plain b { font-family: var(--display); font-weight: 700; }
 .yr { color: var(--slate); }
 .row p { margin: 0; max-width: 36em; }
+.thoughts { display: grid; gap: 28px; }
+.thoughts h3 { font-family: var(--display); font-weight: 700; font-size: 1.1875rem; letter-spacing: -0.01em; margin: 0 0 6px; }
 .cta-block .actions { margin-top: 24px; }
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
@@ -231,10 +233,16 @@ ul.plain b { font-family: var(--display); font-weight: 700; }
 
     <section class="row" aria-labelledby="h-watch">
       <h2 id="h-watch">Exploring</h2>
-      <ul class="plain">
-        <li><b>Software factories:</b> AI agents shipping code, and the pipeline checks that keep them honest.</li>
-        <li><b>Post-quantum cryptography:</b> inventorying where crypto lives and making it swappable.</li>
-      </ul>
+      <div class="thoughts">
+        <article>
+          <h3>Software factories, made concrete</h3>
+          <p>Lauren Tan (<a href="https://x.com/poteto">@poteto</a>) argues the term has become too vague to be useful. Her alternative: move agent judgment into deterministic checks (types, lint rules, tests, formal methods, runtime verification) and keep rules and skills for what tools cannot decide, backed by evals. Pipelines are where those checks run.</p>
+        </article>
+        <article>
+          <h3>Post-quantum cryptography</h3>
+          <p>NIST finalized its first standards in 2024: ML-KEM for key establishment, ML-DSA and SLH-DSA for signatures. Encrypted data captured today can be decrypted later, so long-lived secrets come first. For a platform team the first step is an inventory of where cryptography lives (TLS, certificates, signing, key vaults), then making it swappable.</p>
+        </article>
+      </div>
     </section>
 
     <section class="row cta-block" aria-labelledby="h-work">

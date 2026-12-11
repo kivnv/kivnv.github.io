@@ -34,3 +34,8 @@ Azure, AKS, Container Apps, Terraform · Azure DevOps, Jenkins, ArgoCD, Flux, He
 - Red Hat Certified System Administrator (EX200), earned 2020
 - BA Public Relations and Applied Communication, St. Cyril and St. Methodius University
 - English fluent, German good working knowledge
+
+## Exploring
+
+- **Software factories, made concrete:** following Lauren Tan ([@poteto](https://x.com/poteto)), who argues for pushing agent judgment into deterministic checks (types, lint rules, tests, runtime verification) and evaluating the rules and skills that remain.
+- **Post-quantum cryptography:** NIST's 2024 standards (ML-KEM, ML-DSA, SLH-DSA), starting with an inventory of where cryptography lives and making it swappable.
