@@ -1,6 +1,6 @@
 # Kristiyan Ivanov
 
-**Senior DevOps Engineer** · Azure · Kubernetes · GitOps · DevSecOps · 7+ years
+**Senior DevOps Engineer**  · Azure · Kubernetes · GitOps · DevSecOps · RHCSA ·  RHCOA · 7+ years
 
 Remote B2B and freelance contracts, and management roles · [Site](https://kivnv.github.io) · [LinkedIn](https://www.linkedin.com/in/ivanov-kristiyan/) · [Email](mailto:hsin0@proton.me)
 
@@ -33,9 +33,19 @@ I'm a security-first DevOps engineer who started in a SOC at IBM and still build
 - Deployed, configured and integrated SiteScope, including high-availability environments, and developed automation with Python/Jython.
 - Gathered customers' monitoring requirements, designed solutions to meet them and trained IT teams.
 
-## Skills
+Skills
 
-Azure, AKS, Container Apps, Terraform · Azure DevOps, Jenkins, ArgoCD, Flux, Helm, Unleash · Kubernetes, Docker, Docker Swarm · PostgreSQL, MySQL, MongoDB, Cosmos DB, Redis, RabbitMQ · Azure Monitor, Application Insights, Jaeger, Elasticsearch · Wiz, IBM QRadar, NIS2 · Claude, CodeRabbit
+- Containers & Orchestration: Kubernetes, Azure Kubernetes Service (AKS), Azure Container Apps, Docker, Docker Swarm, Helm
+- Infrastructure as Code & Scripting: Terraform, Bash
+- Azure Managed Services: Microsoft Foundry, Azure Databricks, Azure Cosmos DB, Azure Database for PostgreSQL Flexible Server, Azure Database for MySQL Flexible Server, Azure Managed Redis, Azure Storage Accounts
+- CI/CD & GitOps: Azure DevOps, Jenkins, ArgoCD, Flux, Unleash
+- DevSecOps & Scanning: GitHub Advanced Security for Azure DevOps, Trivy, Dependabot, Wiz
+- Observability: Azure Monitor, Log Analytics, Application Insights, Grafana, Jaeger, Elasticsearch
+- Messaging: RabbitMQ
+- SIEM: IBM QRadar, Splunk
+- AI Coding Agents: Claude Code, OpenAI Codex, OpenCode, Pi, Amp, Hermes Agent, OpenClaw
+- Open-Weight Models & Gateways: Hugging Face, OpenRouter
+- AI Code Review: CodeRabbit
 
 ## Certifications and education
 
@@ -43,9 +53,3 @@ Azure, AKS, Container Apps, Terraform · Azure DevOps, Jenkins, ArgoCD, Flux, He
 - Red Hat Certified System Administrator (EX200), 2020
 - BA Public Relations and Applied Communication, St. Cyril and St. Methodius University
 - English fluent, German good working knowledge
-
-## Where I'm ahead
-
-- **Post-quantum ready:** preparing workloads for post-quantum cryptography: inventory every use of crypto, make algorithms swappable, then adopt NIST's ML-KEM and ML-DSA. Matters most for finance and NIS2-regulated sectors.
-- **Agents governed by code, not prose:** following Lauren Tan ([@poteto](https://x.com/poteto)): if a type, lint or test can enforce a rule, it never goes in a prompt; the rest is kept short and proved with an A/B eval.
-- **Built for the person on call:** traceable changes, least-privilege access, fast rollback.
