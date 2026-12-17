@@ -33,7 +33,7 @@ I'm a security-first DevOps engineer who started in a SOC at IBM and still build
 - Deployed, configured and integrated SiteScope, including high-availability environments, and developed automation with Python/Jython.
 - Gathered customers' monitoring requirements, designed solutions to meet them and trained IT teams.
 
-Skills
+## Skills
 
 - Containers & Orchestration: Kubernetes, Azure Kubernetes Service (AKS), Azure Container Apps, Docker, Docker Swarm, Helm
 - Infrastructure as Code & Scripting: Terraform, Bash
