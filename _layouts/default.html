@@ -9,75 +9,108 @@
 <meta property="og:description" content="{{ site.description }}">
 <meta property="og:type" content="website">
 <style>
-:root { color-scheme: light; --ink: #222; --muted: #666; --rule: #d3d3d3; --link: #1d4e89; }
+:root {
+  color-scheme: light;
+  --desk: #d2d5d9; --paper: #eceef0; --ink: #1c2127; --muted: #59636e; --rule: #c6cbd1;
+  --accent: #1d4e89; --accent-soft: #c9d6e6;
+  --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: #f2f2f2; color: var(--ink); font: 0.9375rem/1.55 "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
-.page { max-width: 960px; margin: 2rem auto; padding: 2.5rem 3rem 3rem; background: #fff; box-shadow: 0 1px 6px rgba(0, 0, 0, .12); overflow-wrap: break-word; }
-a { color: var(--link); text-decoration: none; }
+body { margin: 0; background: var(--desk); color: var(--ink); font: 0.9375rem/1.6 var(--sans); }
+.page { max-width: 960px; margin: 2rem auto; padding: 2.75rem 3rem 3rem; background: var(--paper); box-shadow: 0 2px 14px rgba(0, 0, 0, .14); overflow-wrap: break-word; }
+a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
 p { margin: 0 0 .75rem; }
-ul { margin: 0 0 1rem; padding-left: 1.1rem; }
-li { margin-bottom: .25rem; }
+ul { margin: 0 0 1rem; padding-left: 1.2rem; }
+li { margin-bottom: .3rem; }
+li::marker { content: "\25AA  "; color: var(--accent); }
+strong { font-weight: 650; }
 
-/* header: the "#" heading and the line under it */
+/* header: the "#" heading, with the line under it */
 header { text-align: center; }
-h1 { margin: 0 0 1.25rem; font-size: clamp(1.7rem, 6vw, 2.75rem); font-weight: 200; line-height: 1.2; text-transform: uppercase; letter-spacing: .35em; }
-h1 strong { font-weight: 600; }
-header p { margin: 0; padding: .6rem 0; border-block: 1px solid var(--rule); text-transform: uppercase; letter-spacing: .25em; color: var(--muted); }
+h1 { margin: 0 0 1.4rem; font-size: clamp(1.8rem, 6.4vw, 3rem); font-weight: 200; line-height: 1.15; text-transform: uppercase; letter-spacing: .32em; }
+h1 strong { font-weight: 700; }
+header p { margin: 0; padding: .7rem 0; border-block: 1px solid var(--rule); font: 500 .8rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .3em; color: var(--accent); }
 
-/* each "##" heading becomes a section */
-h2 { margin: 0 0 .9rem; padding-bottom: .35rem; border-bottom: 1px solid var(--rule); font-size: 1.15rem; font-weight: 300; text-transform: uppercase; letter-spacing: .18em; }
-h3 { margin: 1.25rem 0 0; font-size: 1rem; font-weight: 600; }
+/* each "##" heading becomes a section, with an icon picked from its name */
+section { position: relative; margin-bottom: 2.1rem; }
+h2 { display: flex; align-items: center; gap: .65rem; margin: 0 0 1rem; padding-bottom: .45rem; border-bottom: 2px solid var(--accent-soft); font-size: 1.05rem; font-weight: 600; text-transform: uppercase; letter-spacing: .16em; }
+h2::before {
+  content: ""; flex: none; width: 1.25rem; height: 1.25rem; background: var(--accent);
+  -webkit-mask: var(--sec-icon) center / contain no-repeat; mask: var(--sec-icon) center / contain no-repeat;
+}
+.sec-contact { --sec-icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Ccircle%20cx='12'%20cy='12'%20r='4'/%3E%3Cpath%20d='M16%208v5a3%203%200%200%200%206%200v-1a10%2010%200%201%200-3.92%207.94'/%3E%3C/svg%3E"); }
+.sec-profile { --sec-icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M20%2021v-2a4%204%200%200%200-4-4H8a4%204%200%200%200-4%204v2'/%3E%3Ccircle%20cx='12'%20cy='7'%20r='4'/%3E%3C/svg%3E"); }
+.sec-experience { --sec-icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Crect%20x='2'%20y='7'%20width='20'%20height='14'%20rx='2'%20ry='2'/%3E%3Cpath%20d='M16%2021V5a2%202%200%200%200-2-2h-4a2%202%200%200%200-2%202v16'/%3E%3C/svg%3E"); }
+.sec-skills { --sec-icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpolyline%20points='16%2018%2022%2012%2016%206'/%3E%3Cpolyline%20points='8%206%202%2012%208%2018'/%3E%3C/svg%3E"); }
+.sec-certifications { --sec-icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Ccircle%20cx='12'%20cy='8'%20r='7'/%3E%3Cpolyline%20points='8.21%2013.89%207%2023%2012%2020%2017%2023%2015.79%2013.88'/%3E%3C/svg%3E"); }
+.sec-education { --sec-icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M2%203h6a4%204%200%200%201%204%204v14a3%203%200%200%200-3-3H2z'/%3E%3Cpath%20d='M22%203h-6a4%204%200%200%200-4%204v14a3%203%200%200%201%203-3h7z'/%3E%3C/svg%3E"); }
+.sec-languages { --sec-icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Ccircle%20cx='12'%20cy='12'%20r='10'/%3E%3Cline%20x1='2'%20y1='12'%20x2='22'%20y2='12'/%3E%3Cpath%20d='M12%202a15.3%2015.3%200%200%201%204%2010%2015.3%2015.3%200%200%201-4%2010%2015.3%2015.3%200%200%201-4-10%2015.3%2015.3%200%200%201%204-10z'/%3E%3C/svg%3E"); }
+.sec-other { --sec-icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpolygon%20points='13%202%203%2014%2012%2014%2011%2022%2021%2010%2012%2010%2013%202'/%3E%3C/svg%3E"); }
+
+h3 { position: relative; margin: 1.5rem 0 0; font-size: 1.15rem; font-weight: 650; letter-spacing: -.01em; line-height: 1.3; }
 h2 + h3 { margin-top: 0; }
-h3 + p { margin-bottom: .4rem; color: var(--muted); }
-section { margin-bottom: 2rem; }
+h3 + p { margin-bottom: .5rem; font: 400 .8rem/1.5 var(--mono); color: var(--muted); }
+h3 + p strong { font-weight: 600; color: var(--accent); }
+
+/* experience reads as a timeline */
+.sec-experience { padding-left: 1.5rem; }
+.sec-experience h2 { margin-left: -1.5rem; }
+.sec-experience::after { content: ""; position: absolute; left: 3px; top: 3.4rem; bottom: .6rem; width: 2px; background: var(--accent-soft); }
+.sec-experience h3::before { content: ""; position: absolute; z-index: 1; left: -1.5rem; top: .4em; width: 8px; height: 8px; background: var(--accent); }
 
 .columns { display: grid; grid-template-columns: minmax(0, 31%) minmax(0, 1fr); margin-top: 2.5rem; }
 .side { padding-right: 1.75rem; border-right: 1px solid var(--rule); }
 .body { padding-left: 2rem; }
 .side ul { list-style: none; padding: 0; }
-.side h2 { font-size: 1rem; letter-spacing: .1em; }
+.side br { display: none; }
+.sec-contact li::marker { content: none; }
+.side h2 { font-size: .95rem; letter-spacing: .12em; }
+.side strong { display: block; margin-top: .15rem; font: 600 .72rem/1.5 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+.sec-profile p { font-size: 1rem; }
 
-/* contact: the README's links become round icon buttons, chosen from each link's address.
+/* contact: the README's links become plain icon buttons, chosen from each link's address.
    The link text stays in the Markdown (and for screen readers) but is not shown on the page. */
-.contact ul { display: flex; flex-wrap: wrap; gap: .6rem; }
-.contact li { margin: 0; }
-.contact li a {
-  position: relative; display: block; width: 2.5rem; height: 2.5rem; overflow: hidden;
-  white-space: nowrap; text-indent: 150%; border: 1px solid var(--rule); border-radius: 50%;
-  color: var(--link); transition: color .15s, background-color .15s, border-color .15s;
+.sec-contact ul { display: flex; flex-wrap: wrap; gap: .35rem; }
+.sec-contact li { margin: 0; }
+.sec-contact li a {
+  position: relative; display: block; width: 2.6rem; height: 2.6rem; overflow: hidden;
+  white-space: nowrap; text-indent: 150%; color: var(--accent); transition: color .15s, transform .15s;
 }
-.contact li a::before {
-  content: ""; position: absolute; inset: 0; margin: auto; width: 1.2rem; height: 1.2rem; text-indent: 0;
+.sec-contact li a::before {
+  content: ""; position: absolute; inset: 0; margin: auto; width: 1.7rem; height: 1.7rem; text-indent: 0;
   background: currentColor; -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat;
 }
-.contact li a:hover { color: #fff; background: var(--link); border-color: var(--link); text-decoration: none; }
-.contact li a { --icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Ccircle%20cx='12'%20cy='12'%20r='10'/%3E%3Cline%20x1='2'%20y1='12'%20x2='22'%20y2='12'/%3E%3Cpath%20d='M12%202a15.3%2015.3%200%200%201%204%2010%2015.3%2015.3%200%200%201-4%2010%2015.3%2015.3%200%200%201-4-10%2015.3%2015.3%200%200%201%204-10z'/%3E%3C/svg%3E"); }
-.contact li a[href^="mailto:"] { --icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M4%204h16c1.1%200%202%20.9%202%202v12c0%201.1-.9%202-2%202H4c-1.1%200-2-.9-2-2V6c0-1.1.9-2%202-2z'/%3E%3Cpolyline%20points='22%2C6%2012%2C13%202%2C6'/%3E%3C/svg%3E"); }
-.contact li a[href*="linkedin.com"] { --icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M16%208a6%206%200%200%201%206%206v7h-4v-7a2%202%200%200%200-2-2%202%202%200%200%200-2%202v7h-4v-7a6%206%200%200%201%206-6z'/%3E%3Crect%20x='2'%20y='9'%20width='4'%20height='12'/%3E%3Ccircle%20cx='4'%20cy='4'%20r='2'/%3E%3C/svg%3E"); }
-.contact li a[href*="github.com"] { --icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M9%2019c-5%201.5-5-2.5-7-3m14%206v-3.87a3.37%203.37%200%200%200-.94-2.61c3.14-.35%206.44-1.54%206.44-7A5.44%205.44%200%200%200%2020%204.77%205.07%205.07%200%200%200%2019.91%201S18.73.65%2016%202.48a13.38%2013.38%200%200%200-7%200C6.27.65%205.09%201%205.09%201A5.07%205.07%200%200%200%205%204.77a5.44%205.44%200%200%200-1.5%203.78c0%205.42%203.3%206.61%206.44%207A3.37%203.37%200%200%200%209%2018.13V22'/%3E%3C/svg%3E"); }
-.contact li a[href*="twitter.com"], .contact li a[href*="x.com/"] { --icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M23%203a10.9%2010.9%200%200%201-3.14%201.53%204.48%204.48%200%200%200-7.86%203v1A10.66%2010.66%200%200%201%203%204s-4%209%205%2013a11.64%2011.64%200%200%201-7%202c9%205%2020%200%2020-11.5a4.5%204.5%200%200%200-.08-.83A7.72%207.72%200%200%200%2023%203z'/%3E%3C/svg%3E"); }
+.sec-contact li a:hover { color: var(--ink); transform: translateY(-3px); text-decoration: none; }
+.sec-contact li a { --icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Ccircle%20cx='12'%20cy='12'%20r='10'/%3E%3Cline%20x1='2'%20y1='12'%20x2='22'%20y2='12'/%3E%3Cpath%20d='M12%202a15.3%2015.3%200%200%201%204%2010%2015.3%2015.3%200%200%201-4%2010%2015.3%2015.3%200%200%201-4-10%2015.3%2015.3%200%200%201%204-10z'/%3E%3C/svg%3E"); }
+.sec-contact li a[href^="mailto:"] { --icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M4%204h16c1.1%200%202%20.9%202%202v12c0%201.1-.9%202-2%202H4c-1.1%200-2-.9-2-2V6c0-1.1.9-2%202-2z'/%3E%3Cpolyline%20points='22,6%2012,13%202,6'/%3E%3C/svg%3E"); }
+.sec-contact li a[href*="linkedin.com"] { --icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M16%208a6%206%200%200%201%206%206v7h-4v-7a2%202%200%200%200-2-2%202%202%200%200%200-2%202v7h-4v-7a6%206%200%200%201%206-6z'/%3E%3Crect%20x='2'%20y='9'%20width='4'%20height='12'/%3E%3Ccircle%20cx='4'%20cy='4'%20r='2'/%3E%3C/svg%3E"); }
+.sec-contact li a[href*="github.com"] { --icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M9%2019c-5%201.5-5-2.5-7-3m14%206v-3.87a3.37%203.37%200%200%200-.94-2.61c3.14-.35%206.44-1.54%206.44-7A5.44%205.44%200%200%200%2020%204.77%205.07%205.07%200%200%200%2019.91%201S18.73.65%2016%202.48a13.38%2013.38%200%200%200-7%200C6.27.65%205.09%201%205.09%201A5.07%205.07%200%200%200%205%204.77a5.44%205.44%200%200%200-1.5%203.78c0%205.42%203.3%206.61%206.44%207A3.37%203.37%200%200%200%209%2018.13V22'/%3E%3C/svg%3E"); }
+.sec-contact li a[href*="twitter.com"], .sec-contact li a[href*="x.com/"] { --icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M23%203a10.9%2010.9%200%200%201-3.14%201.53%204.48%204.48%200%200%200-7.86%203v1A10.66%2010.66%200%200%201%203%204s-4%209%205%2013a11.64%2011.64%200%200%201-7%202c9%205%2020%200%2020-11.5a4.5%204.5%200%200%200-.08-.83A7.72%207.72%200%200%200%2023%203z'/%3E%3C/svg%3E"); }
 /* the availability line has no link, so it stays as plain text under the icons */
-.contact li:not(:has(a)) { flex-basis: 100%; margin-top: .4rem; font-size: .9rem; color: var(--muted); }
+.sec-contact li:not(:has(a)) { flex-basis: 100%; margin-top: .5rem; font-size: .9rem; color: var(--muted); }
 
-.save { display: block; margin: 0 auto 2rem; padding: .45rem 1.25rem; font: inherit; color: var(--ink); background: #fff; border: 1px solid var(--rule); border-radius: 4px; cursor: pointer; }
-.save:hover { border-color: var(--ink); }
-.save:focus-visible, a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.save { display: block; margin: 0 auto 2rem; padding: .5rem 1.4rem; font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; cursor: pointer; }
+.save:hover { border-color: var(--accent); color: var(--accent); }
+.save:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
 @media screen and (max-width: 700px) {
-  body { background: #fff; }
   .page { margin: 0; padding: 2rem 1.25rem; box-shadow: none; }
-  h1 { letter-spacing: .15em; }
+  h1 { letter-spacing: .14em; }
   .columns { display: flex; flex-direction: column; }
   .side, .body { display: contents; }
   section { order: 3; }
   .body section { order: 2; }
-  section.contact { order: 1; }
+  section.sec-contact { order: 1; }
 }
 @page { size: A4; margin: 12mm; }
 @media print {
-  body { background: #fff; font-size: 9pt; line-height: 1.4; }
+  :root { --paper: #fff; --desk: #fff; }
+  body { font-size: 9pt; line-height: 1.4; }
   .page { max-width: none; margin: 0; padding: 0; box-shadow: none; }
   .columns { margin-top: 1.25rem; }
   .save { display: none; }
@@ -85,30 +118,39 @@ section { margin-bottom: 2rem; }
   section { margin-bottom: 1.1rem; }
   h2, h3, h3 + p { break-after: avoid; }
   li { break-inside: avoid; }
-  a { color: inherit; }
-  .contact ul { display: block; }
-  .contact li { margin-bottom: .25rem; }
-  .contact li a { display: inline; position: static; width: auto; height: auto; overflow: visible; text-indent: 0; border: 0; border-radius: 0; color: inherit; }
-  .contact li a::before { display: none; }
-  .contact li a[href^="http"]::after { content: " \2013  " attr(href); color: var(--muted); }
 }
 </style>
 </head>
 <body>
-{% comment %} README.md is split at each "##" heading; these names go in the left column {% endcomment %}
+{% comment %} README.md is split at each "##" heading. Each section gets a class from its name (for its icon),
+   and the sections named below go in the left column. {% endcomment %}
 {% assign parts = content | split: '<h2' %}
 {% assign side = '' %}
 {% assign body = '' %}
 {% for part in parts offset: 1 %}
-  {% assign heading = part | split: '</h2>' | first %}
-  {% if heading contains 'Contact' %}
-    {% assign section = part | prepend: '<section class="contact"><h2' | append: '</section>' %}
-    {% assign side = side | append: section %}
-  {% elsif heading contains 'Skills' or heading contains 'Certifications' or heading contains 'Education' or heading contains 'Languages' %}
-    {% assign section = part | prepend: '<section><h2' | append: '</section>' %}
+  {% assign heading = part | split: '</h2>' | first | downcase %}
+  {% assign kind = 'other' %}
+  {% assign left = false %}
+  {% if heading contains 'contact' %}
+    {% assign kind = 'contact' %}{% assign left = true %}
+  {% elsif heading contains 'profile' or heading contains 'summary' or heading contains 'about' %}
+    {% assign kind = 'profile' %}
+  {% elsif heading contains 'experience' %}
+    {% assign kind = 'experience' %}
+  {% elsif heading contains 'skill' %}
+    {% assign kind = 'skills' %}{% assign left = true %}
+  {% elsif heading contains 'certif' %}
+    {% assign kind = 'certifications' %}{% assign left = true %}
+  {% elsif heading contains 'educat' %}
+    {% assign kind = 'education' %}{% assign left = true %}
+  {% elsif heading contains 'language' %}
+    {% assign kind = 'languages' %}{% assign left = true %}
+  {% endif %}
+  {% capture opening %}<section class="sec-{{ kind }}"><h2{% endcapture %}
+  {% assign section = part | prepend: opening | append: '</section>' %}
+  {% if left %}
     {% assign side = side | append: section %}
   {% else %}
-    {% assign section = part | prepend: '<section><h2' | append: '</section>' %}
     {% assign body = body | append: section %}
   {% endif %}
 {% endfor %}
