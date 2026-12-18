@@ -53,11 +53,6 @@ Security-first DevOps engineer with 7+ years of experience in Azure, Kubernetes,
 - Deployed, configured and integrated SiteScope, including high-availability environments, and developed automation with Python/Jython.
 - Gathered customers' monitoring requirements, designed solutions to meet them and trained IT teams.
 
-## Current focus
-
-- **Post-quantum readiness.** Inventory every use of cryptography (TLS, certificates, signing, key vaults), make algorithms swappable without a redeploy, then move to NIST's ML-KEM and ML-DSA. It matters most in finance and other NIS2-regulated sectors, where data must stay secret for years.
-- **AI agents governed by code.** Following Lauren Tan (@poteto): if a type, lint or test can enforce a rule, it never goes into a prompt. What remains stays short and is proved with an A/B eval.
-
 ## Skills
 
 **Containers & Orchestration**  
