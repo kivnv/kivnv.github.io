@@ -92,8 +92,8 @@ CodeRabbit
 
 ## Certifications
 
-- Red Hat Certified Specialist in OpenShift Administration (EX280), 2021
-- Red Hat Certified System Administrator (EX200), 2020
+- Red Hat Certified Specialist in OpenShift Administration (EX280)
+- Red Hat Certified System Administrator (EX200)
 
 ## Education
 
