@@ -19,25 +19,25 @@
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--desk); color: var(--ink); font: 0.9375rem/1.6 var(--sans); }
-.page { max-width: 960px; margin: 2rem auto; padding: 2.75rem 3rem 3rem; background: var(--paper); box-shadow: 0 2px 14px rgba(0, 0, 0, .14); overflow-wrap: break-word; }
+.page { max-width: 860px; margin: 2rem auto; padding: 3.25rem clamp(1.5rem, 6vw, 4.5rem) 3.5rem; background: var(--paper); box-shadow: 0 2px 14px rgba(0, 0, 0, .14); overflow-wrap: break-word; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
 p { margin: 0 0 .75rem; }
 ul { margin: 0 0 1rem; padding-left: 1.2rem; }
-li { margin-bottom: .3rem; }
+li { margin-bottom: .4rem; }
 li::marker { content: "\25AA  "; color: var(--accent); }
 strong { font-weight: 650; }
 
 /* header: the "#" heading, with the line under it */
-header { text-align: center; }
+header { margin-bottom: 3rem; text-align: center; }
 h1 { margin: 0 0 1.4rem; font-size: clamp(1.8rem, 6.4vw, 3rem); font-weight: 200; line-height: 1.15; text-transform: uppercase; letter-spacing: .32em; }
 h1 strong { font-weight: 700; }
 header p { margin: 0; padding: .7rem 0; border-block: 1px solid var(--rule); font: 500 .8rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .3em; color: var(--accent); }
 
 /* each "##" heading becomes a section, with an icon picked from its name */
-section { position: relative; margin-bottom: 2.1rem; }
-h2 { display: flex; align-items: center; gap: .65rem; margin: 0 0 1rem; padding-bottom: .45rem; border-bottom: 2px solid var(--accent-soft); font-size: 1.05rem; font-weight: 600; text-transform: uppercase; letter-spacing: .16em; }
+section { position: relative; margin-bottom: 3rem; }
+h2 { display: flex; align-items: center; gap: .75rem; margin: 0 0 1.4rem; padding-bottom: .45rem; border-bottom: 2px solid var(--accent-soft); font-size: 1.05rem; font-weight: 600; text-transform: uppercase; letter-spacing: .16em; }
 h2::before {
   content: ""; flex: none; width: 1.25rem; height: 1.25rem; background: var(--accent);
   -webkit-mask: var(--sec-icon) center / contain no-repeat; mask: var(--sec-icon) center / contain no-repeat;
@@ -51,7 +51,7 @@ h2::before {
 .sec-languages { --sec-icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Ccircle%20cx='12'%20cy='12'%20r='10'/%3E%3Cline%20x1='2'%20y1='12'%20x2='22'%20y2='12'/%3E%3Cpath%20d='M12%202a15.3%2015.3%200%200%201%204%2010%2015.3%2015.3%200%200%201-4%2010%2015.3%2015.3%200%200%201-4-10%2015.3%2015.3%200%200%201%204-10z'/%3E%3C/svg%3E"); }
 .sec-other { --sec-icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpolygon%20points='13%202%203%2014%2012%2014%2011%2022%2021%2010%2012%2010%2013%202'/%3E%3C/svg%3E"); }
 
-h3 { position: relative; margin: 1.5rem 0 0; font-size: 1.15rem; font-weight: 650; letter-spacing: -.01em; line-height: 1.3; }
+h3 { position: relative; margin: 2rem 0 0; font-size: 1.15rem; font-weight: 650; letter-spacing: -.01em; line-height: 1.3; }
 h2 + h3 { margin-top: 0; }
 h3 + p { margin-bottom: .5rem; font: 400 .8rem/1.5 var(--mono); color: var(--muted); }
 h3 + p strong { font-weight: 600; color: var(--accent); }
@@ -62,19 +62,18 @@ h3 + p strong { font-weight: 600; color: var(--accent); }
 .sec-experience::after { content: ""; position: absolute; left: 3px; top: 3.4rem; bottom: .6rem; width: 2px; background: var(--accent-soft); }
 .sec-experience h3::before { content: ""; position: absolute; z-index: 1; left: -1.5rem; top: .4em; width: 8px; height: 8px; background: var(--accent); }
 
-.columns { display: grid; grid-template-columns: minmax(0, 31%) minmax(0, 1fr); margin-top: 2.5rem; }
-.side { padding-right: 1.75rem; border-right: 1px solid var(--rule); }
-.body { padding-left: 2rem; }
-.side ul { list-style: none; padding: 0; }
-.side br { display: none; }
-.sec-contact li::marker { content: none; }
-.side h2 { font-size: .95rem; letter-spacing: .12em; }
-.side strong { display: block; margin-top: .15rem; font: 600 .72rem/1.5 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+.sec-skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem 2.5rem; }
+.sec-skills h2 { grid-column: 1 / -1; margin-bottom: .5rem; }
+.sec-skills p { margin: 0; }
+.sec-skills br { display: none; }
+.sec-skills strong { display: block; margin-bottom: .1rem; font: 600 .72rem/1.5 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
 .sec-profile p { font-size: 1rem; }
 
 /* contact: the README's links become plain icon buttons, chosen from each link's address.
    The link text stays in the Markdown (and for screen readers) but is not shown on the page. */
-.sec-contact ul { display: flex; flex-wrap: wrap; gap: .35rem; }
+.sec-contact { margin: 1.5rem 0 0; }
+.sec-contact ul { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin: 0; padding: 0; list-style: none; }
+.sec-contact li::marker { content: none; }
 .sec-contact li { margin: 0; }
 .sec-contact li a {
   position: relative; display: block; width: 2.6rem; height: 2.6rem; overflow: hidden;
@@ -91,7 +90,7 @@ h3 + p strong { font-weight: 600; color: var(--accent); }
 .sec-contact li a[href*="github.com"] { --icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M9%2019c-5%201.5-5-2.5-7-3m14%206v-3.87a3.37%203.37%200%200%200-.94-2.61c3.14-.35%206.44-1.54%206.44-7A5.44%205.44%200%200%200%2020%204.77%205.07%205.07%200%200%200%2019.91%201S18.73.65%2016%202.48a13.38%2013.38%200%200%200-7%200C6.27.65%205.09%201%205.09%201A5.07%205.07%200%200%200%205%204.77a5.44%205.44%200%200%200-1.5%203.78c0%205.42%203.3%206.61%206.44%207A3.37%203.37%200%200%200%209%2018.13V22'/%3E%3C/svg%3E"); }
 .sec-contact li a[href*="twitter.com"], .sec-contact li a[href*="x.com/"] { --icon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='black'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M23%203a10.9%2010.9%200%200%201-3.14%201.53%204.48%204.48%200%200%200-7.86%203v1A10.66%2010.66%200%200%201%203%204s-4%209%205%2013a11.64%2011.64%200%200%201-7%202c9%205%2020%200%2020-11.5a4.5%204.5%200%200%200-.08-.83A7.72%207.72%200%200%200%2023%203z'/%3E%3C/svg%3E"); }
 /* the availability line has no link, so it stays as plain text under the icons */
-.sec-contact li:not(:has(a)) { flex-basis: 100%; margin-top: .5rem; font-size: .9rem; color: var(--muted); }
+.sec-contact li:not(:has(a)) { flex-basis: 100%; margin-top: .6rem; font-size: .9rem; text-align: center; color: var(--muted); }
 
 .save { display: block; margin: 0 auto 2rem; padding: .5rem 1.4rem; font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; cursor: pointer; }
 .save:hover { border-color: var(--accent); color: var(--accent); }
@@ -101,67 +100,54 @@ h3 + p strong { font-weight: 600; color: var(--accent); }
 @media screen and (max-width: 700px) {
   .page { margin: 0; padding: 2rem 1.25rem; box-shadow: none; }
   h1 { letter-spacing: .14em; }
-  .columns { display: flex; flex-direction: column; }
-  .side, .body { display: contents; }
-  section { order: 3; }
-  .body section { order: 2; }
-  section.sec-contact { order: 1; }
+  .sec-skills { grid-template-columns: 1fr; }
 }
 @page { size: A4; margin: 12mm; }
 @media print {
   :root { --paper: #fff; --desk: #fff; }
   body { font-size: 9pt; line-height: 1.4; }
   .page { max-width: none; margin: 0; padding: 0; box-shadow: none; }
-  .columns { margin-top: 1.25rem; }
   .save { display: none; }
   h1 { font-size: 22pt; margin-bottom: .75rem; }
   section { margin-bottom: 1.1rem; }
+  .sec-contact { margin-top: .75rem; }
+  .sec-skills { gap: .5rem 1.5rem; }
   h2, h3, h3 + p { break-after: avoid; }
   li { break-inside: avoid; }
 }
 </style>
 </head>
 <body>
-{% comment %} README.md is split at each "##" heading. Each section gets a class from its name (for its icon),
-   and the sections named below go in the left column. {% endcomment %}
+{% comment %} README.md is split at each "##" heading. "Contact" goes under the name as icons;
+   every other section stacks in README order, with a class from its name (used for its icon). {% endcomment %}
 {% assign parts = content | split: '<h2' %}
-{% assign side = '' %}
+{% assign contact = '' %}
 {% assign body = '' %}
 {% for part in parts offset: 1 %}
   {% assign heading = part | split: '</h2>' | first | downcase %}
-  {% assign kind = 'other' %}
-  {% assign left = false %}
   {% if heading contains 'contact' %}
-    {% assign kind = 'contact' %}{% assign left = true %}
-  {% elsif heading contains 'profile' or heading contains 'summary' or heading contains 'about' %}
-    {% assign kind = 'profile' %}
-  {% elsif heading contains 'experience' %}
-    {% assign kind = 'experience' %}
-  {% elsif heading contains 'skill' %}
-    {% assign kind = 'skills' %}{% assign left = true %}
-  {% elsif heading contains 'certif' %}
-    {% assign kind = 'certifications' %}{% assign left = true %}
-  {% elsif heading contains 'educat' %}
-    {% assign kind = 'education' %}{% assign left = true %}
-  {% elsif heading contains 'language' %}
-    {% assign kind = 'languages' %}{% assign left = true %}
-  {% endif %}
-  {% capture opening %}<section class="sec-{{ kind }}"><h2{% endcapture %}
-  {% assign section = part | prepend: opening | append: '</section>' %}
-  {% if left %}
-    {% assign side = side | append: section %}
+    {% assign rest = part | split: '</h2>' | last %}
+    {% capture contact %}<section class="sec-contact">{{ rest }}</section>{% endcapture %}
   {% else %}
+    {% assign kind = 'other' %}
+    {% if heading contains 'profile' or heading contains 'summary' or heading contains 'about' %}{% assign kind = 'profile' %}
+    {% elsif heading contains 'experience' %}{% assign kind = 'experience' %}
+    {% elsif heading contains 'skill' %}{% assign kind = 'skills' %}
+    {% elsif heading contains 'certif' %}{% assign kind = 'certifications' %}
+    {% elsif heading contains 'educat' %}{% assign kind = 'education' %}
+    {% elsif heading contains 'language' %}{% assign kind = 'languages' %}
+    {% endif %}
+    {% capture opening %}<section class="sec-{{ kind }}"><h2{% endcapture %}
+    {% assign section = part | prepend: opening | append: '</section>' %}
     {% assign body = body | append: section %}
   {% endif %}
 {% endfor %}
 <div class="page">
   <header>
     {{ parts[0] }}
+    {{ contact }}
   </header>
-  <main class="columns">
-    <div class="side">{{ side }}</div>
-    <div class="body">{{ body }}</div>
-  </main>
+  <main>{{ body }}</main>
 </div>
 <button type="button" class="save" onclick="window.print()">Save as PDF</button>
 </body>
