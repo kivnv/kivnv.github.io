@@ -5,8 +5,8 @@ Senior DevOps Engineer
 ## Contact
 
 - [hsin0@proton.me](mailto:hsin0@proton.me)
-- [linkedin.com/in/ivanov-kristiyan](https://www.linkedin.com/in/ivanov-kristiyan/)
-- [github.com/kivnv](https://github.com/kivnv)
+- [LinkedIn](https://www.linkedin.com/in/ivanov-kristiyan/)
+- [GitHub](https://github.com/kivnv)
 - Open to remote B2B and freelance contracts, and management roles
 
 ## Profile
