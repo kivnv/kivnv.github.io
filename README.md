@@ -11,9 +11,9 @@ Senior DevOps Engineer
 
 ## Profile
 
-Security-first DevOps engineer with 7+ years of experience in Azure, Kubernetes, GitOps and DevSecOps. I started in a SOC at IBM and still build that way: ransomware-aware design, NIS2-aligned practices, Kubernetes monitored with Wiz, and least privilege by default. I build for the person on call, with traceable changes and fast rollback, and I want my work to land directly in the product and with its users.
+Security-first DevOps engineer with 7+ years of experience in Azure, Kubernetes, GitOps and DevSecOps. My focus is ransomware-aware design, NIS2-aligned practices, secrets management, pipeline permissions and least privilege as defaults rather than afterthoughts. I build for the person on call, so my pipelines have traceable changes and fast rollback, because that is what an incident responder needs at 3 a.m. That approach pays off in both speed and safety: production deploys went from monthly to several a day, critical vulnerabilities fell by 99%, high vulnerabilities by 99.7%. I'm also preparing workloads for post-quantum cryptography, which matters most in finance and other NIS2-regulated sectors where data must stay secret for years, since traffic recorded today could be decrypted once quantum computers arrive. The plan is to inventory every use of cryptography (TLS, certificates, signing, key vaults), make algorithms swappable without a redeploy, and then move to NIST's ML-KEM and ML-DSA. I bring the same discipline to AI in delivery: I govern agents with code, not prose. If a type, lint or test can enforce a rule, it never goes into a prompt, and what remains stays short and is proved with an A/B eval, because an untested instruction is a guess. Above all, I want my work to land directly in the product and with its users, and I like to punch above my weight.
 
-**Results:** production deploys went from monthly to several a day, critical vulnerabilities fell by 99% and high vulnerabilities by 99.7%.
+
 
 ## Experience
 
