@@ -92,14 +92,21 @@ CodeRabbit
 
 ## Certifications
 
-- Red Hat Certified Specialist in OpenShift Administration (EX280)
-- Red Hat Certified System Administrator (EX200)
+**EX280**  
+Red Hat Certified Specialist in OpenShift Administration
+
+**EX200**  
+Red Hat Certified System Administrator
 
 ## Education
 
-BA Public Relations and Applied Communication  
-St. Cyril and St. Methodius University
+**BA**  
+Public Relations and Applied Communication, St. Cyril and St. Methodius University
 
 ## Languages
 
-English (fluent), German (good working knowledge)
+**English**  
+Fluent
+
+**German**  
+Good working knowledge
